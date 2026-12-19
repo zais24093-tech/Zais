@@ -1,0 +1,8 @@
+{
+  "name": "Remix QALXAN: Vətən Naminə",
+  "description": "Azərbaycanın bütün bölgələrini əhatə edən taktiki 3D hərbi atıcı oyunu — XTQ, DTX və Sərhəd Qoşunları əməliyyatları, Bayraktar TB2 kəşfiyyat dronu, gecəgörmə (PVS-31) və Cəbbəxana modifikasiyası.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
